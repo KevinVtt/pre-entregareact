@@ -1,0 +1,72 @@
+/* ================================================= */
+/* Layout.css */
+/* Estilos necesarios para el Sticky Footer y la estructura general */
+/* ================================================= */
+
+/* 1. Resetear alturas en contenedores raíz */
+html, body, #root { 
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Buena práctica */
+}
+
+/* 2. Layout Principal (Sticky Footer) */
+.app-layout {
+    display: flex;
+    flex-direction: column;
+}
+
+.app-main-content {
+    flex: 1; 
+    padding: 20px 40px;
+    background-color: white; /* Asegura un fondo claro para el texto */
+    color: #333; /* **Añade esta línea para que el texto sea oscuro** */
+}
+
+/* ------------------------------------------------- */
+/* ESTILOS DEL NAVBAR */
+/* ------------------------------------------------- */
+.navbar-header {
+    background-color: #007bff; /* Color primario de marca (Azul) */
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #ffd700; /* Dorado al pasar el ratón */
+}
+
+/* ------------------------------------------------- */
+/* ESTILOS DEL FOOTER */
+/* ------------------------------------------------- */
+.footer-bar {
+    background-color: #333; /* Color oscuro */
+    color: #ddd;
+    padding: 20px 40px;
+    text-align: center;
+    border-top: 5px solid #0056b3; /* Línea de color de acento */
+    flex-shrink: 0; /* Evita que el footer se comprima */
+}
+
+.social-links {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}

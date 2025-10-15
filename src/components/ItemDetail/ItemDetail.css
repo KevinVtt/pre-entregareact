@@ -1,0 +1,28 @@
+.item-detail-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+
+.product-detail {
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.loading-message {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-top: 50px;
+}
+
+/* Si necesitas que el contenido dentro de Product también esté centrado */
+.product-detail > * {
+    width: 100%;
+    text-align: center;
+}
